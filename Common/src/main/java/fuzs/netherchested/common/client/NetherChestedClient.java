@@ -5,10 +5,9 @@ import fuzs.netherchested.common.client.renderer.blockentity.NetherChestRenderer
 import fuzs.netherchested.common.init.ModRegistry;
 import fuzs.netherchested.common.world.level.block.NetherChestBlock;
 import fuzs.puzzleslib.common.api.client.core.v1.ClientModConstructor;
-import fuzs.puzzleslib.common.api.client.core.v1.context.BlockEntityRenderersContext;
 import fuzs.puzzleslib.common.api.client.core.v1.context.BuiltInBlockModelsContext;
+import fuzs.puzzleslib.common.api.client.core.v1.context.BuiltInClientContentContext;
 import fuzs.puzzleslib.common.api.client.core.v1.context.LayerDefinitionsContext;
-import fuzs.puzzleslib.common.api.client.core.v1.context.MenuScreensContext;
 import fuzs.puzzleslib.common.api.client.gui.v2.tooltip.ItemTooltipRegistry;
 import net.minecraft.client.model.object.chest.ChestModel;
 import net.minecraft.client.renderer.block.BuiltInBlockModels;
@@ -31,14 +30,10 @@ public class NetherChestedClient implements ClientModConstructor {
     }
 
     @Override
-    public void onRegisterBlockEntityRenderers(BlockEntityRenderersContext context) {
-        context.registerBlockEntityRenderer(ModRegistry.NETHER_CHEST_BLOCK_ENTITY_TYPE.value(),
+    public void onRegisterBuiltInClientContent(BuiltInClientContentContext context) {
+        context.registerBlockEntityRenderer(ModRegistry.NETHER_CHEST_BLOCK_ENTITY_TYPE,
                 NetherChestRenderer::new);
-    }
-
-    @Override
-    public void onRegisterMenuScreens(MenuScreensContext context) {
-        context.registerMenuScreen(ModRegistry.NETHER_CHEST_MENU_TYPE.value(), NetherChestScreen::new);
+        context.registerMenuScreen(ModRegistry.NETHER_CHEST_MENU_TYPE, NetherChestScreen::new);
     }
 
     @Override

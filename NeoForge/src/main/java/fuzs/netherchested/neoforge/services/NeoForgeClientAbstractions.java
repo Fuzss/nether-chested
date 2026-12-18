@@ -10,6 +10,6 @@ public final class NeoForgeClientAbstractions implements ClientAbstractions {
     @SuppressWarnings("UnstableApiUsage")
     @Override
     public void onExtractItemDecorations(GuiGraphicsExtractor guiGraphics, Font font, ItemStack itemStack, int posX, int posY) {
-        ItemDecoratorHandler.of(itemStack).render(guiGraphics, font, itemStack, posX, posY);
+        ItemDecoratorHandler.of(itemStack).extractDecorations(guiGraphics, font, itemStack, posX, posY, false);
     }
 }

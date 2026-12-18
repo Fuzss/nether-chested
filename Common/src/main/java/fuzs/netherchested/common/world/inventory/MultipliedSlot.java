@@ -8,7 +8,7 @@ public class MultipliedSlot extends Slot {
     private final int stackSizeMultiplier;
 
     public MultipliedSlot(MultipliedContainer container, int slot, int x, int y) {
-        super(container, slot, x, y);
+        super(container, slot, x, y, Slot.Section.CONTAINER);
         this.stackSizeMultiplier = container.getStackSizeMultiplier();
     }
 

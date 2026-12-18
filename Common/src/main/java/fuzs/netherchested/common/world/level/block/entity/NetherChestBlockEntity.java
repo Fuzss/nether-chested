@@ -9,7 +9,6 @@ import fuzs.netherchested.common.world.inventory.NetherChestMenu;
 import fuzs.netherchested.common.world.item.component.LimitlessItemContainerContents;
 import fuzs.puzzleslib.common.api.block.v1.entity.TickingBlockEntity;
 import fuzs.puzzleslib.common.api.container.v1.ContainerMenuHelper;
-import fuzs.puzzleslib.common.api.container.v1.ListBackedContainer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.component.DataComponentGetter;
@@ -29,6 +28,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.ChestLidController;
 import net.minecraft.world.level.block.entity.ContainerOpenersCounter;
 import net.minecraft.world.level.block.entity.LidBlockEntity;
+import net.minecraft.world.level.block.entity.ListBackedContainer;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
@@ -139,7 +139,7 @@ public class NetherChestBlockEntity extends NamedBlockEntity implements LidBlock
     private class NetherChestContainer implements ListBackedContainer, MultipliedContainer {
 
         @Override
-        public NonNullList<ItemStack> getContainerItems() {
+        public NonNullList<ItemStack> getItems() {
             return NetherChestBlockEntity.this.getItems();
         }
 
@@ -172,6 +172,11 @@ public class NetherChestBlockEntity extends NamedBlockEntity implements LidBlock
         @Override
         public int getStackSizeMultiplier() {
             return NetherChested.CONFIG.get(ServerConfig.class).stackSizeMultiplier;
+        }
+
+        @Override
+        public boolean stillValid(Player player) {
+            return true;
         }
     }
 

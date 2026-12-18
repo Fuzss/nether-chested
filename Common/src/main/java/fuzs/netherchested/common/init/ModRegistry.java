@@ -5,7 +5,7 @@ import fuzs.netherchested.common.world.inventory.NetherChestMenu;
 import fuzs.netherchested.common.world.item.component.LimitlessItemContainerContents;
 import fuzs.netherchested.common.world.level.block.NetherChestBlock;
 import fuzs.netherchested.common.world.level.block.entity.NetherChestBlockEntity;
-import fuzs.puzzleslib.common.api.init.v3.registry.RegistryManager;
+import fuzs.puzzleslib.common.api.init.v4.registrar.RegistryManager;
 import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.world.inventory.MenuType;

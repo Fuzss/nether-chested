@@ -32,8 +32,8 @@ import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.Nullable;
 
+import java.util.Collection;
 import java.util.OptionalInt;
-import java.util.Set;
 
 public final class LimitlessContainerUtils {
     /**
@@ -151,7 +151,7 @@ public final class LimitlessContainerUtils {
     /**
      * @see net.minecraft.world.inventory.AbstractContainerMenu#getQuickCraftPlaceCount(int, int, ItemStack)
      */
-    public static int getQuickCraftPlaceCount(Set<Slot> slots, int dragMode, ItemStack itemStack, Slot slot) {
+    public static int getQuickCraftPlaceCount(Collection<?> slots, int dragMode, ItemStack itemStack, Slot slot) {
         return switch (dragMode) {
             case 0 -> Mth.floor((float) itemStack.getCount() / slots.size());
             case 1 -> 1;

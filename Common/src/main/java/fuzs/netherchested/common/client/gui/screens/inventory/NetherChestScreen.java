@@ -3,7 +3,7 @@ package fuzs.netherchested.common.client.gui.screens.inventory;
 import fuzs.netherchested.common.NetherChested;
 import fuzs.netherchested.common.world.inventory.NetherChestMenu;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Inventory;
@@ -18,7 +18,7 @@ public class NetherChestScreen extends LimitlessContainerScreen<NetherChestMenu>
     }
 
     @Override
-    protected void extractLabels(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY) {
+    protected void extractLabels(GuiGraphicsExtractor guiGraphics) {
         guiGraphics.text(this.font, this.title, this.titleLabelX, this.titleLabelY, 0xFFCFCFCF, false);
         guiGraphics.text(this.font,
                 this.playerInventoryTitle,
@@ -29,9 +29,9 @@ public class NetherChestScreen extends LimitlessContainerScreen<NetherChestMenu>
     }
 
     @Override
-    public void extractBackground(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick) {
-        super.extractBackground(guiGraphics, mouseX, mouseY, partialTick);
-        guiGraphics.blit(RenderPipelines.GUI_TEXTURED,
+    public void extractBackground(GuiGraphicsExtractor guiGraphics) {
+        super.extractBackground(guiGraphics);
+        guiGraphics.blit(GuiPipeline.TEXTURED,
                 CONTAINER_BACKGROUND,
                 this.leftPos,
                 this.topPos,
