@@ -1,0 +1,11 @@
+{
+  "netherchested.configuration.option.netherchested.server.toml.nether_explosion_strength": "Nether Explosion Strength",
+  "netherchested.configuration.option.netherchested.server.toml.nether_explosion_strength.button": "Edit",
+  "netherchested.configuration.option.netherchested.server.toml.nether_explosion_strength.tooltip": "§eStrength of the explosion when a nether chest is trying to be opened in the nether dimension.§r\n§6Default Value: 0§r\n§eValue Range: > -2147483648§r",
+  "netherchested.configuration.option.netherchested.server.toml.stack_size_multiplier": "Stack Size Multiplier",
+  "netherchested.configuration.option.netherchested.server.toml.stack_size_multiplier.button": "Edit",
+  "netherchested.configuration.option.netherchested.server.toml.stack_size_multiplier.tooltip": "§eMultiplier for the max stack size for all items placed in a nether chest.§r\n§6The stack size of already damaged items cannot be increased.§r\n§eDefault Value: 8§r\n§6Value Range: 1 ~ 32§r",
+  "netherchested.configuration.section.netherchested.server.toml": "%s Server Settings",
+  "netherchested.configuration.section.netherchested.server.toml.title": "%s Server Configuration",
+  "netherchested.configuration.title": "%s Configuration"
+}
