@@ -1,4 +1,4 @@
-// 26.4	2026-12-18T15:30:10.618252	netherchested-global/Registries for Reloadable (netherchested[1]): [netherchested]
+// 26.4.1	2026-12-21T02:00:08.504975	netherchested-global/Registries for Reloadable (netherchested[1]): [netherchested]
 5c12cff4a218239340aea1a85bdccc3754440bd1 data/netherchested/advancement/recipes/decorations/nether_chest.json
 ca536f140899d07083df32948ac9d298ed74f2ab data/netherchested/loot_table/blocks/nether_chest.json
 0e17bf153f062ae68e4dfa2683da15bc9b92cbf2 data/netherchested/recipe/nether_chest.json
